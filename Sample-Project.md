@@ -1,18 +1,16 @@
-# Sample C++ Project using PlatformIO and STM32CubeMX
+# Prerequisites
 
-## Prerequisites
+* STM32CubeMX
+* PlatformIO installed in Visual Studio Code
 
-- STM32CubeMX
-- PlatformIO installed in Visual Studio Code
+# Step 1: Project Setup in Visual Studio Code with PlatformIO
 
-## Step 1: Project Setup in Visual Studio Code with PlatformIO
-
-### 1. Launch PlatformIO in Visual Studio Code
-### 2. Create a new project in PlatformIO.
-### 3. Type name of project
-### 4. Select type of microprocessor/board.
-### 5. As framework select STM32Cube
-### 6. Click _Finish_
+## 1. Launch PlatformIO in Visual Studio Code
+## 2. Create a new project in PlatformIO.
+## 3. Type name of project
+## 4. Select type of microprocessor/board.
+## 5. As framework select STM32Cube
+## 6. Click _Finish_
 
 ![Project Setup1](https://github.com/JAQUBA/JQBSTM32_Framework/blob/master/docs/images/1.png)
 

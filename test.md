@@ -9,7 +9,7 @@
 
 1. **Uruchom STM32CubeMX**.
 2. **Wybierz mikrokontroler**: W naszym przypadku `STM32F103C8Tx`.
-
+![](https://github.com/JAQUBA/JQBSTM32_Framework/tree/master/docs/9.png)
 ![STM32CubeMX Pinout1](../../docs/9.png)
 ![STM32CubeMX Pinout2](../../docs/9_2.png)
 

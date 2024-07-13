@@ -24,11 +24,14 @@ As process of setup enviroment is finished you left with platformio.ini file
 
 1. Launch STM32CubeMX.
 2. Select the microcontroller/board
+
 ![STM32CubeMX Pinout1](https://github.com/JAQUBA/JQBSTM32_Framework/blob/master/docs/images/3.png)
+
 3. Configure peripherals: Settings for TASK_TIMER.
 * Values for setting _Counter Period_ (in our case **TaskTimer**is set to generate time resolution of 1000 microseconds)
 * Values for setting _Prescaler_ is PCLK clock frequency minus one (in our case PCLK=8MHz)
 * Timer can be selected freely. Only requirement is, timer should generate interruption
+
 ![STM32CubeMX Pinout1](https://github.com/JAQUBA/JQBSTM32_Framework/blob/master/docs/images/4.png)
 ![STM32CubeMX Pinout1](https://github.com/JAQUBA/JQBSTM32_Framework/blob/master/docs/images/5.png)
 ![STM32CubeMX Pinout1](https://github.com/JAQUBA/JQBSTM32_Framework/blob/master/docs/images/6.png)

@@ -5,12 +5,12 @@
 
 # Step 1: Project Setup in Visual Studio Code with PlatformIO
 
-## 1. Launch PlatformIO in Visual Studio Code
-## 2. Create a new project in PlatformIO.
-## 3. Type name of project
-## 4. Select type of microprocessor/board.
-## 5. As framework select STM32Cube
-## 6. Click _Finish_
+ 1. Launch PlatformIO in Visual Studio Code
+ 2. Create a new project in PlatformIO.
+ 3. Type name of project
+ 4. Select type of microprocessor/board.
+ 5. As framework select STM32Cube
+ 6. Click _Finish_
 
 ![Project Setup1](https://github.com/JAQUBA/JQBSTM32_Framework/blob/master/docs/images/1.png)
 
@@ -18,14 +18,14 @@ As process of setup enviroment is finished you left with platformio.ini file
 
 ![Project Setup2](https://github.com/JAQUBA/JQBSTM32_Framework/blob/master/docs/images/2.png)
 
-## Step 2: Project Setup in STM32CubeMX
+# Step 2: Project Setup in STM32CubeMX
 
-### 1. Launch STM32CubeMX.
-### 2. Select the microcontroller/board
+ 1. Launch STM32CubeMX.
+ 2. Select the microcontroller/board
 
 ![STM32CubeMX Pinout1](https://github.com/JAQUBA/JQBSTM32_Framework/blob/master/docs/images/3.png)
 
-### 4. Configure peripherals: Settings for TASK_TIMER.
+ 4. Configure peripherals: Settings for TASK_TIMER.
 
 * Values for setting _Counter Period_ (in our case **TaskTimer**is set to generate time resolution of 1000 microseconds)
 * Values for setting _Prescaler_ is PCLK clock frequency minus one (in our case PCLK=8MHz)

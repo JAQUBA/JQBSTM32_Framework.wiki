@@ -69,4 +69,8 @@ build_flags =
     -DTASK_TIMER=htim4
 ```
 
-test
+ 3. Delete folder `Drivers` if appear.
+ 4. Create `main.cpp` file in `src/` folder
+ 5. Start making code
+
+![STM32CubeMX Pinout1](https://github.com/JAQUBA/JQBSTM32_Framework/blob/master/docs/images/9.png)

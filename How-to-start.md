@@ -1,3 +1,25 @@
+
+## Usage
+
+To use JQBSTM32_Framework in your project, follow these steps:
+
+1. **Set up the environment**
+    - Install Visual Studio Code and the PlatformIO extension.
+    - Install STM32CubeMX.
+    
+2. **Create a new project**
+    - Use the provided scripts and project templates to quickly start working.
+- Configure STM32CubeMX to generate the startup code for your project.
+
+
+3. **Directory structure**
+    - Hardware resources are located in the `Hardware` directory.
+    - Peripheral libraries are located in the `Utils` directory.
+
+4. **STM32CubeMX**: The project is configured using STM32CubeMX. It can be further customized using this tool.
+
+5. **Visual Studio Code and PlatformIO**: Visual Studio Code with the PlatformIO plugin is required to compile and upload the software to the device.
+
 ## Example Project
 
 ### Step 1: STM32CubeMX Configuration
@@ -27,22 +49,3 @@
     build_flags = 
         -DTASK_TIMER=htim4
     ```
-
-## Usage
-
-To use JQBSTM32_Framework in your project, follow these steps:
-
-1. **Set up the environment**
-    - Install Visual Studio Code and the PlatformIO extension.
-    - Configure STM32CubeMX to generate the startup code for your project.
-
-2. **Create a new project**
-    - Use the provided scripts and project templates to quickly start working.
-
-3. **Directory structure**
-    - Hardware resources are located in the `Hardware` directory.
-    - Peripheral libraries are located in the `Utils` directory.
-
-4. **STM32CubeMX**: The project is configured using STM32CubeMX. It can be further customized using this tool.
-
-5. **Visual Studio Code and PlatformIO**: Visual Studio Code with the PlatformIO plugin is required to compile and upload the software to the device.

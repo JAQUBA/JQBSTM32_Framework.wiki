@@ -1,8 +1,6 @@
 ![Project Status](https://img.shields.io/badge/status-in%20development-yellow)
 ![License](https://img.shields.io/badge/license-GPL-blue)
 
-Note: The project is still in development.
-
 # Project Description
 
 JQBSTM32_Framework is a framework designed to facilitate the development of applications for STM32 microcontrollers. It enables quick and efficient project creation, resource management, and code optimization. The framework includes a set of libraries and tools supporting various aspects of STM32 microcontroller programming.

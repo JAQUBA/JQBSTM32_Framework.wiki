@@ -1,5 +1,5 @@
 # Przykładowy projekt w języku C++ z wykorzystaniem PlatformIO i STM32CubeMX
-![krok_1](https://github.com/JAQUBA/JQBSTM32_Framework/blob/master/docs/1.png)
+![krok_1](https://github.com/JAQUBA/JQBSTM32_Framework/blob/master/docs/images/1.png)
 ## Wymagania wstępne
 
 - STM32CubeMX

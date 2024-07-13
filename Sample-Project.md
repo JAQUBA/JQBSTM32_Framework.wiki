@@ -51,7 +51,7 @@
 
 # Step 3: Prepare enviroment
 
- 1. Create a new project in PlatformIO.
+ 1. Open project in VSC
  2. Configure the `platformio.ini` file:
 
 ```ini
@@ -67,3 +67,6 @@ lib_deps =
     https://github.com/JAQUBA/JQBSTM32_Framework.git
 build_flags = 
     -DTASK_TIMER=htim4
+```
+
+test

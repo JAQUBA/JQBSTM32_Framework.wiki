@@ -55,10 +55,6 @@
  2. Configure the `platformio.ini` file:
 
 ```ini
-[platformio]
-src_dir = ./
-include_dir = Core/Inc
-
 [env:genericSTM32F103C8]
 platform = ststm32
 board = genericSTM32F103C8

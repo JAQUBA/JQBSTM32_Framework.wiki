@@ -33,11 +33,11 @@
 
 ![STM32CubeMX Pinout1](https://github.com/JAQUBA/JQBSTM32_Framework/blob/master/docs/images/7.png)
 
-5. Code Generator:
+ 4. Code Generator:
 
 ![STM32CubeMX Pinout1](https://github.com/JAQUBA/JQBSTM32_Framework/blob/master/docs/images/8.png)
 
- 6. Generate the code by clicking `GENERATE CODE`.
+ 5. Generate the code by clicking `GENERATE CODE`.
 
 # Step 3: Prepare enviroment
 
